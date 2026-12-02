@@ -1,0 +1,11 @@
+{
+  "file": "data/cache/sam/active.json",
+  "bytes": 10767494,
+  "totalRecords": 2865,
+  "totalPages": 29,
+  "pagesPulled": 8,
+  "collected": 800,
+  "requestsUsedToday": 8,
+  "complete": false,
+  "roleRequired": false
+}
